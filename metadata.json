@@ -1,0 +1,6 @@
+{
+  "name": "Luma",
+  "description": "A calm goal-planning and progress-tracking mobile app landing page with interactive portfolio design notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
